@@ -1,0 +1,33 @@
+{
+  "r_version": "R version 4.5.3 (2026-03-11)",
+  "global_cfe_mort_early_20_49": {
+    "drift_pct": -1.0354,
+    "ci_lo": -1.0845,
+    "ci_hi": -0.9864,
+    "p_value": 7.979e-308
+  },
+  "global_cfe_mort_late_50_79": {
+    "drift_pct": -0.7181,
+    "ci_lo": -0.7636,
+    "ci_hi": -0.6725,
+    "p_value": 9.6604e-187
+  },
+  "etwfe_tier1_5_20y": {
+    "att_log": -0.4239,
+    "se": 0.0512,
+    "irr": 0.6545,
+    "pct_change": -34.5525,
+    "ci_lo": -40.798,
+    "ci_hi": -27.648,
+    "p_value": 2.2204e-16
+  },
+  "etwfe_tier3b_western_5_14y": {
+    "att_log": -0.0615,
+    "se": 0.024,
+    "irr": 0.9404,
+    "pct_change": -5.9624,
+    "ci_lo": -10.2846,
+    "ci_hi": -1.432,
+    "p_value": 0.0104
+  }
+}

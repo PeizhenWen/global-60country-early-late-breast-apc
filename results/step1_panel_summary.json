@@ -1,0 +1,135 @@
+{
+  "who_mortality_summary": {
+    "n_countries": 77,
+    "year_min": 1975,
+    "year_max": 2024,
+    "c50_country_years": 3271,
+    "c50_who_pop_pct": 73.65,
+    "c50_deaths_20_plus": 8684944,
+    "c50_deaths_20_49": 1299355,
+    "c50_deaths_50_plus": 7385589,
+    "c50_deaths_50_69": 3565917,
+    "c50_deaths_70_79": 1888733,
+    "c50_early_share_pct": 14.96,
+    "c56_deaths_20_plus": 2572240,
+    "c56_countries": 77,
+    "c25_deaths_20_plus": 3266659,
+    "c25_countries": 77,
+    "pop_concordance_audit": {
+      "overlapping_country_years": 2497,
+      "overlapping_countries": 76,
+      "pearson_r_20_79": 0.9998371117569903,
+      "median_ratio_wb_to_who": 1.0003141496878525,
+      "iqr_ratio_wb_to_who": [
+        0.9985517188117359,
+        1.0117070654310267
+      ]
+    },
+    "icd_bridge_audit": {
+      "C50_ICD8_to_ICD9": {
+        "n_transitions": 42,
+        "median_ratio": 1.0164906257789323,
+        "iqr_ratio": [
+          0.9654360517854909,
+          1.0657961025338758
+        ]
+      },
+      "C50_ICD9_to_ICD10": {
+        "n_transitions": 62,
+        "median_ratio": 0.98214016114508,
+        "iqr_ratio": [
+          0.9399850665157761,
+          1.0291688140032091
+        ]
+      },
+      "C56_ICD8_to_ICD9": {
+        "n_transitions": 26,
+        "median_ratio": 1.0138993799598341,
+        "iqr_ratio": [
+          0.9812648365957771,
+          1.0601836818397254
+        ]
+      },
+      "C56_ICD9_to_ICD10": {
+        "n_transitions": 41,
+        "median_ratio": 0.9686818545090471,
+        "iqr_ratio": [
+          0.9111686384901128,
+          1.020804260108884
+        ]
+      },
+      "C25_ICD8_to_ICD9": {
+        "n_transitions": 25,
+        "median_ratio": 1.009256646400514,
+        "iqr_ratio": [
+          0.9662450146467078,
+          1.0702887268708237
+        ]
+      },
+      "C25_ICD9_to_ICD10": {
+        "n_transitions": 41,
+        "median_ratio": 1.0285287043560398,
+        "iqr_ratio": [
+          0.9594591758900023,
+          1.0785026083791773
+        ]
+      }
+    }
+  },
+  "ci5plus_summary": {
+    "n_countries": 41,
+    "n_non_overlapping_registries": 72,
+    "year_min": 1975,
+    "year_max": 2017,
+    "c50_country_years": 1245,
+    "c50_cases_20_plus": 5306990,
+    "c50_cases_20_49": 1282250,
+    "c50_cases_50_plus": 4024740,
+    "c50_early_share_pct": 24.16
+  },
+  "overlap_countries_n": 36,
+  "overlap_iso3": [
+    "ARG",
+    "AUS",
+    "AUT",
+    "CAN",
+    "CHE",
+    "CHL",
+    "COL",
+    "CRI",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ECU",
+    "ESP",
+    "EST",
+    "FRA",
+    "GBR",
+    "HRV",
+    "IRL",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JPN",
+    "KOR",
+    "LTU",
+    "LVA",
+    "MLT",
+    "NLD",
+    "NOR",
+    "NZL",
+    "PHL",
+    "POL",
+    "PRI",
+    "SVN",
+    "THA",
+    "USA"
+  ],
+  "screening_regime_counts": {
+    "no_organized_program": 41,
+    "organized_50_69": 30,
+    "organized_40_49_early": 4,
+    "high_opportunistic_excluded": 2
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "topic_id": "study",
+  "article": "Study",
+  "total_files": 21,
+  "total_bytes": 47930555,
+  "total_mb": 45.71,
+  "files": [
+    {
+      "relative_path": "primary/CI5plus_Summary.zip",
+      "bytes": 15169200,
+      "sha256": "426143e944fd3efc6b5998a206457c57f4bf6747168eca1fbe9ec061cb1e19a5"
+    },
+    {
+      "relative_path": "primary/mort_availability.zip",
+      "bytes": 223741,
+      "sha256": "78e5004f1f4b393d96a7d661d3b6859d431e02f498c6cad21d92216df97a4205"
+    },
+    {
+      "relative_path": "primary/mort_country_codes.zip",
+      "bytes": 2153,
+      "sha256": "8c410820356fc572845b5281b36f638e044a565f808c4e72efc8fb69b07df6b2"
+    },
+    {
+      "relative_path": "primary/mort_documentation.zip",
+      "bytes": 856659,
+      "sha256": "c4a1db856a08621fd4cc6a8ee986707fa37181b0730d16da13964f41d80368e2"
+    },
+    {
+      "relative_path": "primary/mort_pop.zip",
+      "bytes": 672770,
+      "sha256": "948a71a91c0d877e9b762982f21a12519d54b12cbcb46f6a18eae7f51868952d"
+    },
+    {
+      "relative_path": "primary/morticd08.zip",
+      "bytes": 5447912,
+      "sha256": "93662076d32b3ca378d3f9bd7170ca5c2ec81dc43958c6500ec928fe72886e6d"
+    },
+    {
+      "relative_path": "primary/morticd09.zip",
+      "bytes": 13511573,
+      "sha256": "71c96f66c67f0ae8fb0da942e9ba1a0b050b6d60450c58997c49fe6ba16f9b6f"
+    },
+    {
+      "relative_path": "primary/morticd10_add.zip",
+      "bytes": 1908788,
+      "sha256": "88c494db690c741aaecd417bdc8c68d110329700d832291c65f57427fc609c0f"
+    },
+    {
+      "relative_path": "primary/who_mortality_icd10_c50_c56_c25_observed.csv.gz",
+      "bytes": 467259,
+      "sha256": "9ee371c8efe96de4b6c9b85288e44b82991a72306ae9dcf0f033ca795e7249de"
+    },
+    {
+      "relative_path": "validation/MANUAL_DOWNLOAD_NOTES.md",
+      "bytes": 1094,
+      "sha256": "1e81a6b7ec7ca4b032fe4c756869a13dce25beb027e89e2252c07c26f040cc12"
+    },
+    {
+      "relative_path": "validation/external_epi_portals_verified.json",
+      "bytes": 401,
+      "sha256": "71e25f527a2a478090b93463f49f03e4542abb8a397038e0332ee69db588970f"
+    },
+    {
+      "relative_path": "validation/oecd_cancer_screening_df_screen.csv",
+      "bytes": 1581337,
+      "sha256": "90383b6bf9ed311a43809ec8664d4aa6add9445eab2fd739750c48124ca95747"
+    },
+    {
+      "relative_path": "validation/who_gho_alcohol_per_capita.json.gz",
+      "bytes": 1601345,
+      "sha256": "3877ab974109f1aa66dad47385583a8a789abd3ed847a49a52cff3755b4f9ecb"
+    },
+    {
+      "relative_path": "validation/who_gho_female_bmi30_obesity.json.gz",
+      "bytes": 406128,
+      "sha256": "6133b154873cc3f5d6c5e8521a8d408a464de1ce6af10ef756c5f35174c99d68"
+    },
+    {
+      "relative_path": "validation/who_gho_female_bmi_mean.json.gz",
+      "bytes": 310178,
+      "sha256": "b4fdbd673bad232f646dba1e5df01783f088e9cff5e6d8f590e973383184272b"
+    },
+    {
+      "relative_path": "validation/worldbank_female_labor_force_1960_2024.csv",
+      "bytes": 484571,
+      "sha256": "10a71a58fec2d743363fc78059319b9723f958377ff2a66cb2a0447fef3f0c17"
+    },
+    {
+      "relative_path": "validation/worldbank_female_tertiary_edu_1960_2024.csv",
+      "bytes": 522774,
+      "sha256": "1ac199c59bae9ef945927199ca1e6412553e125de748ddde4dba2486c965a9e1"
+    },
+    {
+      "relative_path": "validation/worldbank_fertility_tfr_1960_2024.csv",
+      "bytes": 533471,
+      "sha256": "f1184b7b3ca9b516bc8ec6aabf9a7e60c9d7bffb695f37bef219ddeb1efc172e"
+    },
+    {
+      "relative_path": "validation/worldbank_gdp_pcap_ppp_1960_2024.csv",
+      "bytes": 555591,
+      "sha256": "a6a2910630ed900e128302b80bb13e9dcb798ca5ba12a48d658c28ebdcb26d40"
+    },
+    {
+      "relative_path": "validation/worldbank_health_exp_pcap_2000_2024.csv",
+      "bytes": 489652,
+      "sha256": "697811693da11c8f9b2adcf7b8fda4fb5ff96c4c0f444b22a6fe2c1fb45c3ac7"
+    },
+    {
+      "relative_path": "validation/worldbank_unwpp_female_pop_5yr_1970_2024.csv.gz",
+      "bytes": 3183958,
+      "sha256": "c144c170e681a660ecdbfb83bea68b431429ff3557b20033375f0f6d797a1497"
+    }
+  ]
+}
