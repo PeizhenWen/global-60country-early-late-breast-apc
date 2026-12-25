@@ -1,0 +1,94 @@
+{
+  "code/01_build_harmonized_panel.py": {
+    "bytes": 43057,
+    "sha256": "7d2315fec51e707a0893c9f8cb5cd2d491c049f76ecb80017802ec01d06015b8"
+  },
+  "code/02_apc_and_macro_mediation.py": {
+    "bytes": 34808,
+    "sha256": "fe888c60be0eb60a27abc6dbbf51b5035bb6e3462921250d8f14709b655618ff"
+  },
+  "code/03_quasi_experimental_did_ascm.py": {
+    "bytes": 41646,
+    "sha256": "a936efcb74fb287458fc6387c18ab28b2e31131b8e5fd72fead90c773f61113f"
+  },
+  "code/04_r_cross_verification.R": {
+    "bytes": 5361,
+    "sha256": "f9b4a53e73f23a35f140182435614dd3c55c037021d0c20e33b570823dfd9bb0"
+  },
+  "code/05_cohort_age_period_sensitivity.py": {
+    "bytes": 60349,
+    "sha256": "d109f2c584f4502e79e2972314e70b3bfb85a419982dccb89d5c9ed0347ba9ce"
+  },
+  "code/06_extended_apc_screening_analysis.py": {
+    "bytes": 63513,
+    "sha256": "e71ddb579fbd0b06b132076f6be6fba1aa01b75007a5eba3d74bc308760dcfe1"
+  },
+  "code/07_r_cross_verification_extended.R": {
+    "bytes": 17377,
+    "sha256": "ccdf550d1d4ff59ee8227aa000513bbd0de4d5689fe1f4252d6a250bd73c394c"
+  },
+  "code/08_generate_figures.py": {
+    "bytes": 35090,
+    "sha256": "e777d04521b5a3f551e206e3ba5e3032135154f2dbc39b9e07ed505da11e2ae5"
+  },
+  "results/country_apc_incidence_41countries.csv": {
+    "bytes": 14375,
+    "sha256": "c61bbc5bcc0950108c9dfcb9d7871c9a7867d1f4c221b3580752ff4609c7c893"
+  },
+  "results/country_apc_mortality_77countries.csv": {
+    "bytes": 34101,
+    "sha256": "ccfdfbe442689ab73a8bdf4d16eae39e02013b5b06fe8d5c2084673db61fb2d7"
+  },
+  "results/country_drift_incidence_20_74.csv": {
+    "bytes": 12097,
+    "sha256": "3c68fbc5822fb28a86ba6bc2496dd4a02d89c8629901ff4c8437844a0d4387e8"
+  },
+  "results/country_drift_mortality_77_profiled.csv": {
+    "bytes": 22633,
+    "sha256": "5b7fc772d349dd1dc0d1b7a75eca7ab3a9211f7cb47f427850978aca7b71ac9a"
+  },
+  "results/extended_apc_screening_results.json": {
+    "bytes": 503197,
+    "sha256": "ad6375e6d21ccc272e9111808a1b8b5b440ffcd6f51af2f58c3af7ef7306e4d2"
+  },
+  "results/incidence_mortality_decoupling_36countries.csv": {
+    "bytes": 11254,
+    "sha256": "0b5038790e208db9dbaa9c560aec51f501c3840632b9e7afd43f99c902cf587c"
+  },
+  "results/matched_national_decoupling_19.csv": {
+    "bytes": 3798,
+    "sha256": "b30bcd33dfbb5fd2dd6ddb5842cb77556615f605e0c3dd1cd0bf1b91ab698c91"
+  },
+  "results/post_covid_deviation_63.csv": {
+    "bytes": 5752,
+    "sha256": "b6f12191d3b4a15a53a75b4b9c723cfb0c29fd6278424fda18649f0d25eb8256"
+  },
+  "results/post_covid_mortality_audit.csv": {
+    "bytes": 10192,
+    "sha256": "f0ac7b1553f81a344f8f2be5923783be9002085f17e3084df64ff531ee4b85d3"
+  },
+  "results/r_cross_verification_extended.json": {
+    "bytes": 5390,
+    "sha256": "8c7ae879c812f8fae677b7ce3e5f1716f3abee5b92862fc6e291fe2685285c9d"
+  },
+  "results/screening_policy_table_77_verified.csv": {
+    "bytes": 12230,
+    "sha256": "986df482d8029f6ac6eb392b5f387ead32505adf0166cd404b6b3a67c0460dd7"
+  },
+  "results/step1_panel_summary.json": {
+    "bytes": 2947,
+    "sha256": "7bdcc39347d4209303f4260bad994dddfa75fc8024c5691f03a5d8f2c87a594e"
+  },
+  "results/step2_apc_macro_results.json": {
+    "bytes": 210598,
+    "sha256": "413325808436aaff703e9a2188d1d3973a09f3bb40ff9c7677cd9969b1080801"
+  },
+  "results/step3_quasi_experimental_results.json": {
+    "bytes": 1034757,
+    "sha256": "0e3127463316e5164568f7c92151e948742a9feca42e9b5d5d8470ec9ccae4d0"
+  },
+  "results/step4_r_cross_verification.json": {
+    "bytes": 703,
+    "sha256": "b9b88f8c2f131248d8b405be937acbbbbcb79b847b8ca514c11ca0bfe359ace1"
+  }
+}

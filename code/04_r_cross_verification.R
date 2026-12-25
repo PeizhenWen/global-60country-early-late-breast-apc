@@ -16,7 +16,7 @@ ver_dir  <- file.path(base_dir, "_WORK/06_verification")
 
 # Log R session info
 sink(file.path(ver_dir, "r_session_info.txt"))
-cat("=== R Session Information for Study ===\n")
+cat("=== R Session Information for Article 09 (B08) ===\n")
 print(sessionInfo())
 sink()
 
